@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "315705685369",
+    "project_id": "adoptahuella",
+    "storage_bucket": "adoptahuella.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:315705685369:android:569151dc3e13d3586faba8",
+        "android_client_info": {
+          "package_name": "com.example.adopta_huella"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7rr8O7q43uQ7y8uz4dEz00U5sunByzNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
